@@ -23,6 +23,12 @@ Shows used memory (e.g. `9.8/16 GB`) next to the clock, updated every 2 seconds.
 - Memory numbers come from `host_statistics64` and `vm.swapusage`: two system calls every 2 s.
 - The process list is built **only when you open the menu** and freed when it closes.
 
+## Download
+
+Prefer not to build it? Download `MiniRAM.zip` from the [latest release](https://github.com/GiuseppeSavoia/low-ram-monitor/releases/latest), unzip it and move `MiniRAM.app` to Applications.
+
+The app is not notarized by Apple, so the first time macOS blocks it: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. Building from source (below) avoids this.
+
 ## Install
 
 Requires macOS 13+ on Apple Silicon and the Xcode Command Line Tools (`xcode-select --install`).
